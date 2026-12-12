@@ -228,7 +228,7 @@ export default function Import() {
               3. Results
             </h2>
             <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-3xl bg-[#3E5F66] p-5 text-[#FBF6EC]">
+              <div className="rounded-3xl bg-[#27363F] p-5 text-[#EEF0F4]">
                 <p className="text-sm font-bold tracking-wider uppercase">Accuracy on unseen photos</p>
                 <p className="font-serif text-6xl font-bold">{pct(stage.report.correct, stage.report.tested)}</p>
                 <p className="text-[15px]">

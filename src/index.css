@@ -8,61 +8,61 @@
 
 @custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
 
-/* Retro palette: Steel Teal #578088, Dolphin Gray #74948C, Light French Beige #CFB580,
-   Milk Chocolate #864E3E, Copper Red #CA7C4C. Semantic tokens switch with the theme. */
+/* Winter berry palette: Snowflake #DCE0E8, Mist #8EA1AE, Pine #27363F, Berry #6B212C,
+   Branch #685652, Frosty Silver #BEB3AC. Semantic tokens switch with the theme. */
 :root {
-  --bg: #f5eedf;
-  --surface: #fbf6ec;
-  --surface-2: #eadcbf;
-  --ink: #3a231b;
-  --ink-soft: #6b4335;
-  --line: #e4d6b8;
-  --line-strong: #c9b48e;
-  --heading-accent: #b4683a;
-  --primary: #3e5f66;
-  --on-primary: #fbf6ec;
-  --accent: #ca7c4c;
-  --on-accent: #2b160f;
-  --sage: #74948c;
-  --on-sage: #1f1410;
-  --beige: #cfb580;
-  --cam: #3a231b;
-  --figure-body: #578088;
-  --figure-head: #864e3e;
+  --bg: #eef0f4;
+  --surface: #fafbfc;
+  --surface-2: #dce0e8;
+  --ink: #27363f;
+  --ink-soft: #52626d;
+  --line: #dadfe6;
+  --line-strong: #b3bcc6;
+  --heading-accent: #6b212c;
+  --primary: #27363f;
+  --on-primary: #fafbfc;
+  --accent: #6b212c;
+  --on-accent: #fafbfc;
+  --sage: #8ea1ae;
+  --on-sage: #151d22;
+  --beige: #beb3ac;
+  --cam: #27363f;
+  --figure-body: #4e6472;
+  --figure-head: #685652;
   --finger-thumb: #c0532b;
   --finger-index: #2f6874;
   --finger-middle: #a87a12;
   --finger-ring: #557a45;
   --finger-little: #7d3f72;
-  --palm: #864e3e;
+  --palm: #685652;
   color-scheme: light;
 }
 
 [data-theme='dark'] {
-  --bg: #1e1411;
-  --surface: #2b1c17;
-  --surface-2: #3a2720;
-  --ink: #f5eedf;
-  --ink-soft: #d9c49a;
-  --line: #4a332a;
-  --line-strong: #6b5043;
-  --heading-accent: #e3a37c;
-  --primary: #8fb5bc;
-  --on-primary: #1e1411;
-  --accent: #ca7c4c;
-  --on-accent: #2b160f;
-  --sage: #74948c;
-  --on-sage: #1f1410;
-  --beige: #cfb580;
-  --cam: #140d0b;
-  --figure-body: #8fb5bc;
-  --figure-head: #cfb580;
+  --bg: #151d22;
+  --surface: #1e282f;
+  --surface-2: #27363f;
+  --ink: #eef0f4;
+  --ink-soft: #b9c4cc;
+  --line: #2e3e48;
+  --line-strong: #4a5c68;
+  --heading-accent: #d98a95;
+  --primary: #8ea1ae;
+  --on-primary: #151d22;
+  --accent: #9c3343;
+  --on-accent: #ffffff;
+  --sage: #8ea1ae;
+  --on-sage: #151d22;
+  --beige: #beb3ac;
+  --cam: #0e1418;
+  --figure-body: #8ea1ae;
+  --figure-head: #beb3ac;
   --finger-thumb: #f0a07a;
   --finger-index: #8cc4cf;
   --finger-middle: #e8c86a;
   --finger-ring: #a6cc8f;
   --finger-little: #d9a3cf;
-  --palm: #cfb580;
+  --palm: #beb3ac;
   color-scheme: dark;
 }
 

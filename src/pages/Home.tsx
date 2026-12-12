@@ -126,7 +126,7 @@ export default function Home() {
           <div className="grid gap-5 md:grid-cols-2">
             <a
               href={href('translate')}
-              className="group flex min-h-[300px] flex-col justify-between gap-8 rounded-[32px] bg-[#3E5F66] p-8 text-[#FBF6EC] no-underline"
+              className="group flex min-h-[300px] flex-col justify-between gap-8 rounded-[32px] bg-[#27363F] p-8 text-[#EEF0F4] no-underline"
             >
               <Captions size={44} strokeWidth={1.6} aria-hidden />
               <div className="flex flex-col gap-3">
@@ -142,7 +142,7 @@ export default function Home() {
             </a>
             <a
               href={href('learn')}
-              className="group flex min-h-[300px] flex-col justify-between gap-8 rounded-[32px] bg-[#CA7C4C] p-8 text-[#2B160F] no-underline"
+              className="group flex min-h-[300px] flex-col justify-between gap-8 rounded-[32px] bg-[#6B212C] p-8 text-[#FAFBFC] no-underline"
             >
               <BookOpen size={44} strokeWidth={1.6} aria-hidden />
               <div className="flex flex-col gap-3">
@@ -242,7 +242,7 @@ export default function Home() {
         <Contact />
 
         {/* Closing call to action */}
-        <section className="flex flex-col items-center gap-5 rounded-[32px] bg-[#3E5F66] px-6 py-14 text-center text-[#FBF6EC]">
+        <section className="flex flex-col items-center gap-5 rounded-[32px] bg-[#27363F] px-6 py-14 text-center text-[#EEF0F4]">
           <h2 className="max-w-2xl font-serif text-[clamp(30px,3.6vw,44px)] leading-tight font-bold">
             Try your first sign today
           </h2>
@@ -259,7 +259,7 @@ export default function Home() {
             </a>
             <a
               href={href('translate')}
-              className="flex min-h-14 items-center gap-2 rounded-full border-2 border-[#FBF6EC] px-7 text-lg font-bold text-[#FBF6EC] no-underline hover:bg-white/10"
+              className="flex min-h-14 items-center gap-2 rounded-full border-2 border-[#EEF0F4] px-7 text-lg font-bold text-[#EEF0F4] no-underline hover:bg-white/10"
             >
               Start translating
             </a>

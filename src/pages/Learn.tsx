@@ -152,7 +152,7 @@ export default function Learn({ initialSign }: { initialSign: string | null }) {
         <CameraView
           videoRef={videoRef}
           canvasRef={canvasRef}
-          className="min-h-[380px] min-w-0 rounded-[28px] border-[6px] border-[#578088]"
+          className="min-h-[380px] min-w-0 rounded-[28px] border-[6px] border-[#8EA1AE]"
         >
           <CameraGate camera={camera.status} tracker={tracker} onStart={camera.start} title="Turn on your camera to practise" />
           <span className="absolute top-4 left-4 rounded-full bg-surface px-3.5 py-2 text-sm font-bold text-primary">Your turn</span>
@@ -167,8 +167,8 @@ export default function Learn({ initialSign }: { initialSign: string | null }) {
           )}
           <div aria-live="polite" className="absolute inset-x-4 bottom-4">
             {correct ? (
-              <div className="flex flex-wrap items-center gap-3 rounded-[20px] bg-[#3E5F66] p-3 pl-4 text-[#FBF6EC]">
-                <span className="flex size-10 items-center justify-center rounded-full bg-beige text-[#2B160F]">
+              <div className="flex flex-wrap items-center gap-3 rounded-[20px] bg-[#27363F] p-3 pl-4 text-[#EEF0F4]">
+                <span className="flex size-10 items-center justify-center rounded-full bg-beige text-[#27363F]">
                   <Check size={22} strokeWidth={3} aria-hidden />
                 </span>
                 <span className="flex-1 text-[17px]">
@@ -198,7 +198,7 @@ export default function Learn({ initialSign }: { initialSign: string | null }) {
 
         {/* Watch */}
         <div className="relative flex min-h-[380px] min-w-0 flex-col overflow-hidden rounded-[28px] bg-surface-2">
-          <span className="absolute top-4 left-4 rounded-full bg-surface px-3.5 py-2 text-sm font-bold text-[#864E3E] dark:text-beige">
+          <span className="absolute top-4 left-4 rounded-full bg-surface px-3.5 py-2 text-sm font-bold text-[#6B212C] dark:text-beige">
             Watch
           </span>
           <div className="px-24 pt-4 text-center">

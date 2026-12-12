@@ -156,7 +156,7 @@ export default function Record({ initialSign }: { initialSign: string | null }) 
           <CameraView
             videoRef={videoRef}
             canvasRef={canvasRef}
-            className="aspect-[4/3] min-w-0 flex-[1.4_1_440px] self-start rounded-[28px] border-[6px] border-[#578088]"
+            className="aspect-[4/3] min-w-0 flex-[1.4_1_440px] self-start rounded-[28px] border-[6px] border-[#8EA1AE]"
           >
             <CameraGate camera={camera.status} tracker={tracker} onStart={camera.start} title="Turn on your camera to record" />
             {ready && (
@@ -166,7 +166,7 @@ export default function Record({ initialSign }: { initialSign: string | null }) 
             )}
             {phase.kind === 'countdown' && (
               <div className="absolute inset-0 flex items-center justify-center bg-black/30" aria-live="assertive">
-                <span className="font-serif text-[140px] leading-none font-bold text-[#FBF6EC]">{phase.n}</span>
+                <span className="font-serif text-[140px] leading-none font-bold text-[#FAFBFC]">{phase.n}</span>
               </div>
             )}
             {phase.kind === 'recording' && (

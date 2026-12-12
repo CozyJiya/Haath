@@ -282,7 +282,7 @@ export default function Translate() {
       >
         {primary ? (
           <>
-            <p lang={lang} className="rounded-xl bg-black/75 px-5 py-2 text-[clamp(24px,3.4vw,40px)] leading-tight font-bold text-[#FBF6EC]">
+            <p lang={lang} className="rounded-xl bg-black/75 px-5 py-2 text-[clamp(24px,3.4vw,40px)] leading-tight font-bold text-[#FAFBFC]">
               {primary}
               <span className="ml-1.5 inline-block h-[0.85em] w-1 translate-y-[0.1em] animate-pulse rounded bg-accent" aria-hidden />
             </p>
@@ -296,7 +296,7 @@ export default function Translate() {
           camera.status === 'on' &&
           tracker === 'ready' &&
           !noSigns && (
-            <p className="rounded-xl bg-black/60 px-5 py-2 text-lg font-medium text-[#FBF6EC]">
+            <p className="rounded-xl bg-black/60 px-5 py-2 text-lg font-medium text-[#FAFBFC]">
               Your signs will appear here as subtitles
             </p>
           )

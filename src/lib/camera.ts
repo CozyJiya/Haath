@@ -240,7 +240,7 @@ function drawOverlay(c: HTMLCanvasElement | null, v: HTMLVideoElement, f: Frame)
   ctx.lineJoin = 'round'
 
   if (f.pose) {
-    ctx.strokeStyle = 'rgba(143, 181, 188, 0.85)'
+    ctx.strokeStyle = 'rgba(142, 161, 174, 0.85)'
     ctx.lineWidth = unit * 1.6
     for (const [a, b] of POSE_LINES) {
       const p = f.pose[a]
@@ -255,7 +255,7 @@ function drawOverlay(c: HTMLCanvasElement | null, v: HTMLVideoElement, f: Frame)
 
   for (const hand of [f.left, f.right]) {
     if (!hand) continue
-    ctx.strokeStyle = '#CA7C4C'
+    ctx.strokeStyle = '#D98A95'
     ctx.lineWidth = unit * 1.4
     for (const [a, b] of HAND_CONNECTIONS) {
       ctx.beginPath()
@@ -265,7 +265,7 @@ function drawOverlay(c: HTMLCanvasElement | null, v: HTMLVideoElement, f: Frame)
     }
     hand.forEach(([x, y], i) => {
       const tip = FINGERTIPS.includes(i)
-      ctx.fillStyle = tip ? '#8FB5BC' : '#F5EEDF'
+      ctx.fillStyle = tip ? '#DCE0E8' : '#FAFBFC'
       ctx.beginPath()
       ctx.arc(x * w, y * h, unit * (tip ? 1.7 : 1.15), 0, Math.PI * 2)
       ctx.fill()
