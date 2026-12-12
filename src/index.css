@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/fraunces';
+@import '@fontsource/dm-sans/400.css';
+@import '@fontsource/dm-sans/500.css';
+@import '@fontsource/dm-sans/700.css';
+@import '@fontsource/noto-sans-devanagari/500.css';
+@import '@fontsource/noto-sans-devanagari/700.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* Retro palette: Steel Teal #578088, Dolphin Gray #74948C, Light French Beige #CFB580,
+   Milk Chocolate #864E3E, Copper Red #CA7C4C. Semantic tokens switch with the theme. */
+:root {
+  --bg: #f5eedf;
+  --surface: #fbf6ec;
+  --surface-2: #eadcbf;
+  --ink: #3a231b;
+  --ink-soft: #6b4335;
+  --line: #e4d6b8;
+  --line-strong: #c9b48e;
+  --heading-accent: #b4683a;
+  --primary: #3e5f66;
+  --on-primary: #fbf6ec;
+  --accent: #ca7c4c;
+  --on-accent: #2b160f;
+  --sage: #74948c;
+  --on-sage: #1f1410;
+  --beige: #cfb580;
+  --cam: #3a231b;
+  --figure-body: #578088;
+  --figure-head: #864e3e;
+  --finger-thumb: #c0532b;
+  --finger-index: #2f6874;
+  --finger-middle: #a87a12;
+  --finger-ring: #557a45;
+  --finger-little: #7d3f72;
+  --palm: #864e3e;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #1e1411;
+  --surface: #2b1c17;
+  --surface-2: #3a2720;
+  --ink: #f5eedf;
+  --ink-soft: #d9c49a;
+  --line: #4a332a;
+  --line-strong: #6b5043;
+  --heading-accent: #e3a37c;
+  --primary: #8fb5bc;
+  --on-primary: #1e1411;
+  --accent: #ca7c4c;
+  --on-accent: #2b160f;
+  --sage: #74948c;
+  --on-sage: #1f1410;
+  --beige: #cfb580;
+  --cam: #140d0b;
+  --figure-body: #8fb5bc;
+  --figure-head: #cfb580;
+  --finger-thumb: #f0a07a;
+  --finger-index: #8cc4cf;
+  --finger-middle: #e8c86a;
+  --finger-ring: #a6cc8f;
+  --finger-little: #d9a3cf;
+  --palm: #cfb580;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-heading-accent: var(--heading-accent);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-sage: var(--sage);
+  --color-on-sage: var(--on-sage);
+  --color-beige: var(--beige);
+  --color-cam: var(--cam);
+  --font-serif: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'DM Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', 'DM Sans', sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  [lang='hi'] {
+    font-family: var(--font-hindi);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

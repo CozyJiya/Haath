@@ -1,0 +1,9 @@
+node_modules
+dist
+
+# Raw datasets: large, and covered by their own licences. Only the generated sign pack
+# (public/signs/pack.json) ships with the site.
+Indian/
+dataset/
+Datasets/
+*.zip
