@@ -1,19 +1,16 @@
 import {
   ArrowRight,
   BookOpen,
-  Bug,
   Camera,
   Captions,
   CheckCircle2,
   Clock,
   Hand,
   Lock,
-  Mail,
-  MessageCircleQuestion,
   Sparkles,
 } from 'lucide-react'
 import { SiteHeader } from '../components/ui'
-import { CONTACT_EMAIL } from '../data/site'
+import { ContactForm } from '../components/ContactForm'
 import { href } from '../lib/router'
 
 const STEPS = [
@@ -41,69 +38,18 @@ const LATER = ['Food words', 'Short sentences', 'The number 0', 'Smoother letter
 const chip = 'rounded-full border border-line bg-surface px-3 py-1 text-[15px] font-medium'
 
 function Contact() {
-  const mail = (subject: string, body: string) =>
-    `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
-  const cards = [
-    {
-      icon: Bug,
-      title: 'Found a mistake?',
-      text: 'A sign it gets wrong, an animation that looks off, or something that doesn’t work. Tell me and I’ll fix it.',
-      cta: 'Report an error',
-      link: mail(
-        'Haath: error report',
-        'Which page (Translate or Learn):\nWhich sign:\nWhat happened:\nWhat you expected:\nDevice and browser:\n',
-      ),
-    },
-    {
-      icon: MessageCircleQuestion,
-      title: 'Have a question?',
-      text: 'About Indian Sign Language, how Haath works, a sign you’d like added, or anything else.',
-      cta: 'Ask a question',
-      link: mail('Haath: question', ''),
-    },
-  ]
   return (
-    <section id="contact" aria-labelledby="contact-title" className="flex scroll-mt-6 flex-col gap-8">
+    <section id="contact" aria-labelledby="contact-title" className="grid scroll-mt-6 gap-8 lg:grid-cols-[1fr_1.6fr]">
       <div className="flex flex-col gap-3">
         <h2 id="contact-title" className="font-serif text-[clamp(32px,4vw,48px)] font-bold">
           Get in touch
         </h2>
-        <p className="max-w-2xl text-[17px] leading-relaxed text-ink-soft">
-          Haath is a student project and gets better with every report. Errors, questions and ideas are all welcome.
+        <p className="max-w-md text-[17px] leading-relaxed text-ink-soft">
+          Haath is a student project and gets better with every report. Found a sign it gets wrong, an animation that
+          looks off, or have a question or idea? Send a message here.
         </p>
       </div>
-      <div className="grid gap-5 md:grid-cols-2">
-        {cards.map((c) => (
-          <div key={c.title} className="flex flex-col items-start gap-4 rounded-[28px] border border-line bg-surface p-7">
-            <span className="flex size-12 items-center justify-center rounded-full bg-surface-2">
-              <c.icon size={22} aria-hidden />
-            </span>
-            <h3 className="text-[22px] font-bold">{c.title}</h3>
-            <p className="text-[16px] leading-relaxed text-ink-soft">{c.text}</p>
-            {CONTACT_EMAIL ? (
-              <a
-                href={c.link}
-                className="mt-auto flex min-h-12 items-center gap-2 rounded-full bg-ink px-6 font-bold text-bg no-underline"
-              >
-                <Mail size={18} aria-hidden />
-                {c.cta}
-              </a>
-            ) : (
-              <p className="mt-auto rounded-full bg-surface-2 px-4 py-2 text-[15px] font-bold text-ink-soft">
-                Contact details coming soon
-              </p>
-            )}
-          </div>
-        ))}
-      </div>
-      {CONTACT_EMAIL && (
-        <p className="text-[15px] text-ink-soft">
-          Or write directly to{' '}
-          <a href={`mailto:${CONTACT_EMAIL}`} className="font-bold text-ink">
-            {CONTACT_EMAIL}
-          </a>
-        </p>
-      )}
+      <ContactForm />
     </section>
   )
 }

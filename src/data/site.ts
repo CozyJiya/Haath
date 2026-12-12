@@ -1,6 +1,6 @@
 /**
- * Where visitors send error reports and questions. Leave empty until there's a real address:
- * the contact section then says "contact details coming soon" instead of showing a fake one.
- * Example: export const CONTACT_EMAIL = 'name@example.com'
+ * The Formspree form that contact messages are sent to (they arrive in your email inbox).
+ * Paste the form's ID, the part after /f/ in its link: for https://formspree.io/f/abcdwxyz
+ * the ID is 'abcdwxyz'. While it's empty, the contact form says "coming soon" instead.
  */
-export const CONTACT_EMAIL = ''
+export const FORMSPREE_FORM_ID = 'xdezerpb'
